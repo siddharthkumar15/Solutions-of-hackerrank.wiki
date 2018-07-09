@@ -1,4 +1,4 @@
-Welcome to the Solutions-of-hackerrank wiki!
+Welcome to the Solutions-of-hackerrank
 
 This is the solution of "Hello, World!"
 
