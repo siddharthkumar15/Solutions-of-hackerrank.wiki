@@ -1,0 +1,5 @@
+1    a = int(input())
+2    b = int(input())
+3    print(a+b)
+4    print(a-b)
+5    print(a*b)
